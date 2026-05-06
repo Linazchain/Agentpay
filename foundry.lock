@@ -1,0 +1,20 @@
+{
+  "lib/account-abstraction": {
+    "tag": {
+      "name": "v0.7.0",
+      "rev": "7af70c8993a6f42973f520ae0752386a5032abe7"
+    }
+  },
+  "lib/openzeppelin-contracts": {
+    "tag": {
+      "name": "v5.0.2",
+      "rev": "dbb6104ce834628e473d2173bbc9d47f81a9eec3"
+    }
+  },
+  "lib/permit2": {
+    "branch": {
+      "name": "main",
+      "rev": "cc56ad0f3439c502c246fc5cfcc3db92bb8b7219"
+    }
+  }
+}
