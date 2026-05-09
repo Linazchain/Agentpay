@@ -1,0 +1,8 @@
+{
+  "chainId": 80002,
+  "network": "polygon-amoy",
+  "AgentWalletFactory": "0xe4286D6e2e35E67A9C0DBC93bF9966315E119380",
+  "AgentWallet": "0xD104e3655d98866d4C0DF90a66F310b392BEEaF2",
+  "deployedAt": "2026-05-09",
+  "deployer": "0xD1f63dD747267AdC430861E4eA0A68e15266a4D6"
+}
